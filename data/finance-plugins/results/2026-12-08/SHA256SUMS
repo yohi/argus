@@ -1,0 +1,6 @@
+40c67fedcc21b880ed334868cffe7075eab3986d300b15365689a6f120fa0a1a  data/finance-plugins/results/2026-12-08/finance_plugins_final.csv
+f2fd1143b10896aae11a07d9b6960fce8b059c440c2ca0d32178fb49f40de8f7  data/finance-plugins/results/2026-12-08/evidence.jsonl
+488aa720ea969db247280841498d94faf0db73bbad4ffdd832940e0d8c4f4314  data/finance-plugins/results/2026-12-08/research_progress.json
+181b1f55b45042ae3c0d96b3ec6989f6fe4f2baa9e177154b3d5a598aff12331  docs/research/finance-plugins/2026-12-08/analyst_plugin_selection.md
+0883d45aa6280b545eb64c77435befd5459b55739d8734b1aacf5196808ac74b  docs/research/finance-plugins/2026-12-08/completion_report.md
+f2b36388ad87beda035bf6d13f854a628465bde77320a2e32f9d5f73715d9aac  prompts/chatgpt/equity_intelligence_project_prompt.md
