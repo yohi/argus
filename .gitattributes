@@ -1,0 +1,3 @@
+# The fixed input must retain its original byte representation.
+data/finance-plugins/input/*.csv -text
+docs/research/finance-plugins/TASK_PROMPT.md -text
